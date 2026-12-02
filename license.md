@@ -139,4 +139,4 @@ noticed — both by other players and by the anti-cheat.
 
 ---
 
-*valorant-utility-pack · Updated 2026-12-01 · Shared under the MIT License*
+*valorant-utility-pack · Updated 2026-12-02 · Shared under the MIT License*
